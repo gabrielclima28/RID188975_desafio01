@@ -1,0 +1,178 @@
+/* Geral*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+html {
+    font-family: 'Inter', sans-serif;
+    width: 100%;
+    height: 100%;
+    font-size: 16px;
+}
+
+body{
+    margin: 0;
+    font-weight: 800;
+    margin:0 0 0 0;
+}
+
+h1{
+    font-size: 3.75rem; /* 60 px*/
+}
+
+h2{
+    font-size: 2.5rem ; /* 40 px*/
+}
+
+p{
+    font-size: 1.250rem;
+}
+
+/* Header */
+
+#header{
+    background-color: #303030;
+    text-align: left;
+    color: white;
+    height: 29.6875rem;
+}
+
+.title{
+   font-weight: 600;
+   padding: 11.875rem 0 0 3.875rem;
+   margin: auto;
+}
+
+.subtitle{
+    font-weight: 500;
+    margin-left: 3.875rem;
+
+}
+
+.number-information{
+    background-color: #f9f9f9;
+    color: black;
+    display: grid;
+    grid-auto-flow: column;
+    columns: auto;
+    align-items: center;
+    padding-left: 10.6875rem;
+    height: 14.3125rem;
+}
+
+.numbers{
+    text-align: left;
+    align-items: center;
+    
+}
+
+.numbers-destaque{
+    font-weight: 600;
+    margin: auto;
+}
+
+.numbers-text{
+    font-weight: 400;
+    margin-top: 0.25rem;
+    
+}
+
+
+#history {
+    width: 100%;
+    padding: 5.625rem 0;
+    background-color: #fff;
+}
+
+.container-text-image {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    max-width: 85rem;
+    margin: 0 auto;
+    padding: 0 40px;
+    gap: 4.6875rem;
+}
+
+.card {
+    flex: 2;
+}
+
+#subtitle {
+    font-size: 2.5rem;
+    font-weight: 500;
+    color: black;
+    line-height: 1.1;
+    margin-bottom: 2.1875rem;
+    justify-content: flex-start;
+}
+
+#text {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: #444;
+    line-height: 1.5;
+}
+
+#image-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+}
+
+#image-wrapper img {
+    width: 100%;
+    max-width: 27.25rem;
+    height: 32.5rem;
+    object-fit: cover;
+    border-radius: 2.8rem;
+    display: block;
+}
+
+
+#section-forms{
+    background-color: #303030;
+    text-align: center;
+    color: white;
+}
+
+
+#title-forms{
+    padding-top: 3.4375rem;
+    font-size: 2rem;
+    font-weight: 700;
+    padding-bottom: 3.5725rem;
+    margin: auto;
+
+}
+
+input{
+    width: 31.75rem;
+    height: 4.5rem;
+    border-radius: .625rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    padding-left: 2rem;    
+}
+
+
+input:first-child{
+    margin-bottom: 3.375rem;
+}
+
+#btn-fale-conosco{
+    width: 17.875rem;
+    height: 4.625rem;
+    background-color: #C07212;
+    color: white;
+    border-radius: 0.625rem;
+    margin-bottom:  3.4375rem;
+    margin-top:  3.4375rem;
+    font-size: 1.875rem;
+    font-weight: 700;
+}
